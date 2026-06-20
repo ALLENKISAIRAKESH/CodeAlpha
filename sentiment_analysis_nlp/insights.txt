@@ -1,0 +1,13 @@
+KEY INSIGHTS — Amazon Reviews Sentiment Analysis
+==================================================
+
+1. Overall sentiment is predominantly POSITIVE (75.3% of reviews).
+2. Negative reviews account for 11.1% of the dataset.
+3. Neutral reviews represent 13.6% of all reviews.
+4. Average polarity score is 0.298 (scale: -1 to +1).
+5. Star rating and sentiment polarity have a correlation of 0.645.
+6. Most positively reviewed product: Laptop Stand (avg polarity: 0.341).
+7. Most negatively reviewed product: External Hard Drive (avg polarity: 0.233).
+8. Positive reviews tend to be longer, suggesting engaged customers write more.
+9. 5-star reviews are almost entirely classified as positive sentiment.
+10. 1-star reviews reliably correspond to negative sentiment classification.

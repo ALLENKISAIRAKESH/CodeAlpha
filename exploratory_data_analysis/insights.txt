@@ -1,0 +1,13 @@
+KEY INSIGHTS — Superstore EDA
+==================================================
+
+1. West region generated the highest total sales ($10,985,855).
+2. Technology category is the most profitable ($8,594,091).
+3. Consumer segment is the largest revenue contributor (34.8%).
+4. Top sub-category by sales: Copiers ($18,093,509).
+5. Loss-making sub-categories: None.
+6. Monthly sales show seasonal peaks — likely November–December holiday effect.
+7. Discount–Profit correlation is -0.084 — higher discounts tend to reduce profit.
+8. Standard Class is the most popular shipping mode (5,939 orders).
+9. Arizona is the top state by sales ($1,395,984).
+10. Sales and Profit have a positive correlation of 0.887.
